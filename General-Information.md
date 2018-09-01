@@ -15,3 +15,5 @@ Welcome to the Winsen_ZH03B Python project wiki!
 
 
 ![USB adapter to ZH03B connections](https://www.circuitlab.com/circuit/62rv677eme4z/winsen_zh03b/)
+
+<a href="https://www.circuitlab.com/circuit/62rv677eme4z/winsen_zh03b/"><img src="https://www.circuitlab.com/circuit/62rv677eme4z/screenshot/540x405/"/></a>
