@@ -14,6 +14,4 @@ Welcome to the Winsen_ZH03B Python project wiki!
 [CP2102 datasheet](https://www.silabs.com/products/interface/usb-bridges/classic-usb-bridges/device.cp2102)
 
 
-![USB adapter to ZH03B connections](https://www.circuitlab.com/circuit/62rv677eme4z/winsen_zh03b/)
-
 <a href="https://www.circuitlab.com/circuit/62rv677eme4z/winsen_zh03b/"><img src="https://www.circuitlab.com/circuit/62rv677eme4z/screenshot/540x405/"/></a>
