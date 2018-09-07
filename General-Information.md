@@ -8,7 +8,7 @@
 [Aerosol Chamber Characterization for Commercial Particulate Matter (PM) Sensor Evaluation
 ](http://www.aaqr.org/files/article/6748/AAQR-17-12-AC3-0611_proof.pdf)
 
-  The sensor starts up in a auto-sample mode that outputs a sample every few seconds.  In this mode the sensor consumes its nominal current (~120mA )and runs the fan continuously. The simple version of the driver simply reads the binary stream and prints out the detected values as they arrive. The vendor refers to this behavior as "Initiative Upload" mode.  To obtain the ~10mA sleeping current, a more sophisticated driver is necessary that can set the "Q&A" interactive mode and control sensor sleep modes.
+  The sensor starts up in a auto-sample mode that outputs a sample every few seconds.  In this mode the sensor consumes its nominal current (~100mA )and runs the fan continuously. The simple version of the driver simply reads the binary stream and prints out the detected values as they arrive. The vendor refers to this behavior as "Initiative Upload" mode.  To obtain the ~20mA sleeping current, a more sophisticated driver is necessary that can set the "Q&A" interactive mode and control sensor sleep modes.
 
 
    A CP2102 USB adapter was used to provide the serial port interface and power supply for the sensor:
