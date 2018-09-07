@@ -2,7 +2,7 @@ Tested power usage and sampling behavior in Dormant mode.
 
 1. If readings are taken while in Dormant mode, readings will be 0.
 2. Power consumption drops to 0.02A with fan OFF.
-3. Fan should be enabled before sample request, allow ~500mSec to obtain air-stream sample.
+3. Fan should be enabled before sample request, allow 10 seconds to obtain reliably stable air-stream sample. FanON command results in Q&A mode of operation ( explicit read command required ).  
 
 Power consumption in stream mode:
 
