@@ -2,7 +2,7 @@
 
 Laser Dust sensor module is a common type, small size sensor, using laser scattering principle to detect the dust particles in air, with good selectivity and stability. It is easy to use, with serial port output & PWM output. This series of products include ZH03,ZH03A and ZH03B.
 
-[This appears to be the same sensor described here - dfrobot SEN0177](https://www.dfrobot.com/wiki/index.php/PM2.5_laser_dust_sensor_SKU:SEN0177)
+[This appears to be a similar sensor, from a different company described here - dfrobot SEN0177](https://www.dfrobot.com/wiki/index.php/PM2.5_laser_dust_sensor_SKU:SEN0177)
 
 
 # Features
