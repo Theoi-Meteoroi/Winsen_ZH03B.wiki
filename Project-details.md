@@ -6,9 +6,7 @@ Laser Dust sensor module is a common type, small size sensor, using laser scatte
 
 
 # Features
-Good consistency, Real time response
-Accurate data, Low power consumption
-Minus resolution of particle diameter 0.3 μm
+Good consistency, Real time response. Accurate data, Low power consumption. Resolution of particle diameter 0.3 μm
 
 # Main Applications
 It’s widely used in air purifiers , ventilation systems , portable instrument, air quality monitoring equipment, air conditioner, and smart home equipment.
